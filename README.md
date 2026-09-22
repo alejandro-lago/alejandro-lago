@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hey
 
 <!--
 **alejandro-lago/alejandro-lago** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
