@@ -1,9 +1,9 @@
-<div align="center">
-
 # Hey 👋
 
 **Desarrollador Full-Stack/Back-End | Java · Spring Boot · .NET · React · JavaScript**
 
+<div align="center">
+  
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=6DB33F&center=true&vCenter=true&width=500&lines=Java+%2B+Spring+Boot+developer;.NET+%2F+C%23+enthusiast;React+%2B+Vite+on+the+frontend;Always+shipping+something)](https://git.io/typing-svg)
 
 </div>
